@@ -1,4 +1,4 @@
-# 🏠 DormMate
+#  DormMate
 
 **A centralized web platform for managing chores and shared expenses among roommates.**
 
@@ -8,13 +8,13 @@ DormMate helps college students who share dormitories or apartments replace info
 
 ---
 
-## 📌 Problem Statement
+##  Problem Statement
 
 Managing shared responsibilities like household chores and recurring utility bills is often disorganized. Poor tracking and informal agreements lead to misunderstandings and financial disputes between roommates. DormMate replaces that chaos with accountability and transparency, improving living conditions and promoting roommate harmony.
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Secure Authentication:** register, log in, and log out securely
 - **Household Management:** create a household, generate a unique join code, and let roommates join with it
@@ -26,7 +26,7 @@ Managing shared responsibilities like household chores and recurring utility bil
 
 ---
 
-## 🎯 Objectives & Success Criteria
+##  Objectives & Success Criteria
 
 | Objective | Success Criteria |
 | --- | --- |
@@ -38,7 +38,7 @@ Managing shared responsibilities like household chores and recurring utility bil
 
 ---
 
-## 🚫 Out of Scope
+##  Out of Scope
 
 - Full accounting or financial management software integration
 - Processing real payments (banking or e-wallet gateways)
@@ -49,7 +49,7 @@ Managing shared responsibilities like household chores and recurring utility bil
 
 ---
 
-## 👥 Team
+##  Team
 
 | Role | Name |
 | --- | --- |
@@ -62,6 +62,6 @@ Managing shared responsibilities like household chores and recurring utility bil
 
 ---
 
-## 📄 License
+##  License
 
 This project is developed for academic purposes.
